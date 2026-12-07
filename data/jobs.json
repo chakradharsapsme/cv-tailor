@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:21:42+00:00",
+ "updated": "2026-12-07T16:55:58+00:00",
  "sources": [
   "Jooble",
   "Google Jobs"
@@ -9,8 +9,8 @@
  "usage": {
   "apify_month": "2026-10",
   "apify_results": 144,
-  "apify_spent_usd": 0.15,
-  "jooble_requests": 67
+  "apify_spent_usd": 0.16,
+  "jooble_requests": 68
  },
  "jobs": [
   {
@@ -27,7 +27,7 @@
    "query": "SAP S2P",
    "key": "solutionengineerfsiemergingenterprise|snowflake",
    "firstSeen": "2026-11-25T15:33:03+00:00",
-   "lastSeen": "2026-12-04T05:54:19+00:00",
+   "lastSeen": "2026-12-07T16:55:58+00:00",
    "sources": [
     "Jooble"
    ]
@@ -717,25 +717,6 @@
    ]
   },
   {
-   "title": "Financial Business Analyst (FAR)",
-   "company": "Gulfstream",
-   "location": "United Kingdom",
-   "pay": "",
-   "url": "https://jooble.org/desc/-2366400392495811549?ckey=SAP+Ariba&rgn=55127&pos=1&groupId=40910&elckey=-5291890476136845190&p=1&aq=-1619341976318295788&cid=20595&jobAge=29&brelb=100&bscr=47.57058&scr=47.57058",
-   "posted": "2026-10-06",
-   "source": "Jooble",
-   "sourceId": "-2366400392495811549",
-   "snippet": "...partnering environment would be beneficial. Proficiency in Microsoft Excel, Power Query, and experience with financial systems such as SAP and/or Sage would be advantageous. Experience using Power BI or other data visualisation and reporting tools would be desirable....",
-   "type": "Full-time",
-   "query": "SAP Ariba",
-   "key": "financialbusinessanalystfar|gulfstream",
-   "firstSeen": "2026-10-07T11:45:47+00:00",
-   "lastSeen": "2026-10-23T10:00:55+00:00",
-   "sources": [
-    "Jooble"
-   ]
-  },
-  {
    "title": "IT&D SAP Business Process Owner, P2P - 12 month FTC (Slough, Berkshire, GB, SL1 1DT)",
    "company": "Reckitt",
    "location": "Henley-on-Thames",
@@ -771,25 +752,6 @@
    "lastSeen": "2026-10-28T11:18:34+00:00",
    "sources": [
     "Google Jobs · Learn4Good"
-   ]
-  },
-  {
-   "title": "Demo Engineering Business Analyst",
-   "company": "Ping Identity",
-   "location": "United Kingdom",
-   "pay": "",
-   "url": "https://jooble.org/desc/-8299816601764248209?ckey=SAP+P2P&rgn=55127&pos=45&groupId=40910&elckey=7124028852303663416&p=1&aq=-2854064064266180323&cid=20595&jobAge=1085&brelb=100&bscr=11.593572&scr=11.593572",
-   "posted": "2026-08-25",
-   "source": "Jooble",
-   "sourceId": "-8299816601764248209",
-   "snippet": "About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People...",
-   "type": "Full-time",
-   "query": "SAP P2P",
-   "key": "demoengineeringbusinessanalyst|pingidentity",
-   "firstSeen": "2026-10-09T11:52:35+00:00",
-   "lastSeen": "2026-10-23T10:00:55+00:00",
-   "sources": [
-    "Jooble"
    ]
   }
  ]

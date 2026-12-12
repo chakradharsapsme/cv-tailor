@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:55:02+00:00",
+ "updated": "2026-12-12T20:41:35+00:00",
  "sources": [
   "Jooble",
   "Google Jobs"
@@ -9,8 +9,8 @@
  "usage": {
   "apify_month": "2026-10",
   "apify_results": 144,
-  "apify_spent_usd": 0.2,
-  "jooble_requests": 72
+  "apify_spent_usd": 0.21,
+  "jooble_requests": 73
  },
  "jobs": [
   {
@@ -27,7 +27,7 @@
    "query": "SAP S2P",
    "key": "solutionengineerfsiemergingenterprise|snowflake",
    "firstSeen": "2026-11-25T15:33:03+00:00",
-   "lastSeen": "2026-12-11T21:55:02+00:00",
+   "lastSeen": "2026-12-12T20:41:35+00:00",
    "sources": [
     "Jooble"
    ]
@@ -451,158 +451,6 @@
    ]
   },
   {
-   "title": "SAP Procurement Analyst",
-   "company": "Whitehall Resources Ltd",
-   "location": "Weybridge",
-   "pay": "£36,000-£60,000 per year",
-   "url": "https://talents.studysmarter.co.uk/companies/whitehall-resources-ltd/sap-procurement-analyst-9611425/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "",
-   "source": "Google Jobs · Talents By StudySmarter",
-   "sourceId": "LiiEQGUZWM3aS6kzAAAAAA==",
-   "snippet": "Social network you want to login/join with:\nSAP Procurement Analyst – SAP, P2P\nWhitehall Resources is seeking an SAP Procurement Analyst for an initial 12-month fixed-term contract with a client based in Weybridge, Surrey. The role offers a hybrid working arrangement post-probation, with up to 2 days from home per week.\nAs an SAP Procurement Analyst, you will support procurement processes across\nIT services and supply chains, ensure compliance with procurement policies, and manage end-to-end sourcing via SAP. You will collaborate with internal teams and third-party suppliers across Europe and beyond.\nRequirements:\n• Procurement or supply chain experience\n• Experience with ERP systems such as SAP or Microsoft Dynamics\n• Knowledge of the full P2P lifecycle and procurement compliance\n• Familiarity with tendering, supplier onboarding, and contract support\n• Strong stakeholder engagement skills (internal and external)\n• Proficiency in Microsoft Office and document preparation for audits\nDesirable:\n• Interest in working with a globally recognized technology leader\n• Desire to work in a dynamic, multicultural team with growth opportunities\n• Willingness to contribute to business-critical sourcing and IT transformation initiatives\nIf interested, please apply!\nKeywords: Procurement, SAP, P2P, Sourcing, Vendor Management, ERP, Stakeholder Engagement, Audit Support, Tender, IT Procurement, Microsoft Office\nAll applicants must be eligible to work in the specified country/location.\nWhitehall Resources is an equal opportunities employer committed to diversity and inclusion. All qualified applicants will receive consideration regardless of race, religion, gender identity or expression, sexual orientation, national origin, pregnancy, disability, age, veteran status, or other characteristics.\n#J-18808-Ljbffr\nExperience: 3 years required",
-   "type": "",
-   "query": "SAP P2P in the last week",
-   "key": "sapprocurementanalyst|whitehallresources",
-   "firstSeen": "2026-10-28T11:18:34+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Talents By StudySmarter"
-   ]
-  },
-  {
-   "title": "SAP Accounts Payable / P2P Specialist",
-   "company": "Hays Accountancy and Finance",
-   "location": "Newton Aycliffe",
-   "pay": "£30,000-£40,000 per year",
-   "url": "https://talents.studysmarter.co.uk/companies/hays-accountancy-and-finance/sap-accounts-payable-p2p-specialist-6710828/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "",
-   "source": "Google Jobs · Talents By StudySmarter",
-   "sourceId": "vp-vSPRJSsgEOL-lAAAAAA==",
-   "snippet": "Job Description\nYour new company\nAn expanding manufacturing company is looking to enhance their finance function with the addition of a new Accounts Payable / Purchase Ledger specialist.\nYour new role\nWith specific responsibility for a portfolio of key suppliers, you will also be the key contact for setting up a growing number of complex new suppliers after all aspects of the ledger, you will enj\noy \"sorting out reconciliations\" and \"getting to the bottom\" of any discrepancies or queries whilst building relationships with the supplier contacts.\nWhat you'll need to succeed\nYou will be an experienced AP/PL specialist, one who enjoys working under pressure and to tight deadlines. The ideal candidate will have experience of working on ERP systems and will relish the opportunity to improve processes and controls.\nWhat you'll get in return\nYou will be offered a permanent contract and the opportunity to work with a growing team during an existing period of expansion and beyond.\n• Flexible working around a 37 hour week\n• 25 days holiday plus BH\n• Access to the Company Bonus scheme\n• Enhanced pension\n• Subsidised benefits such as healthcare and eye care\n• Death in Service benefit\nWhat you need to do now\nIf you're interested in this role, click 'apply now' to forward an up-to-date copy of your CV, or call us now.\nIf this job isn't quite right for you, but you are looking for a new position, please contact us for a confidential discussion about your career.\nHays Specialist Recruitment Limited acts as an employment agency for permanent recruitment and employment business for the supply of temporary workers. By applying for this job you accept the T&C's, Privacy Policy and Disclaimers which can be found at hays\nExperience: 3 years required",
-   "type": "",
-   "query": "SAP P2P in the last week",
-   "key": "sapaccountspayablep2pspecialist|haysaccountancyandfinance",
-   "firstSeen": "2026-10-28T11:18:34+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Talents By StudySmarter"
-   ]
-  },
-  {
-   "title": "Hybrid Procurement Assistant - P2P & SAP (London)",
-   "company": "Beaumont Select",
-   "location": "Horsham",
-   "pay": "£30,001-£50,000 per year",
-   "url": "https://talents.studysmarter.co.uk/companies/beaumont-select/horsham/hybrid-procurement-assistant-p2p-sap-london-27361530/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "",
-   "source": "Google Jobs · Talents By StudySmarter",
-   "sourceId": "z7QEknnicHFKDXfIAAAAAA==",
-   "snippet": "A leading recruitment firm in the UK is seeking a Procurement Assistant for a 12-month fixed-term contract. In this role, you will provide crucial commercial support for a major infrastructure programme. Responsibilities include contract administration, stakeholder assistance, and maintaining commercial records. The ideal candidate has over 2 years of procurement experience and strong knowledge of\nP2P processes. This position offers a hybrid work environment, requiring 2-3 days on-site in London, with competitive compensation between £30,001 and £50,000 per annum. #J-18808-Ljbffr\nExperience: 3 years required",
-   "type": "",
-   "query": "SAP P2P in the last week",
-   "key": "hybridprocurementassistantp2psaplondon|beaumontselect",
-   "firstSeen": "2026-10-28T11:18:34+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Talents By StudySmarter"
-   ]
-  },
-  {
-   "title": "SAP S/4HANA Change Lead – P2P, Local Government",
-   "company": "Lorien",
-   "location": "Stoke-on-Trent",
-   "pay": "",
-   "url": "https://talents.studysmarter.co.uk/companies/lorien/stoke-on-trent/sap-s-4hana-change-lead-p2p-local-government-18716298/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "",
-   "source": "Google Jobs · Talents By StudySmarter",
-   "sourceId": "kjcJMfPDVVajt5zwAAAAAA==",
-   "snippet": "A leading IT recruitment firm is looking for an experienced Change Manager to oversee the change management strategy for a significant SAP ERP S/4HANA implementation within a local authority environment. This position involves ensuring the smooth adoption of new processes, stakeholder engagement, and minimizing disruption. Ideal candidates will have substantial experience in change management, par\nticularly in public sector organizations, and be familiar with SAP S/4HANA and related methodologies. The role offers flexibility with onsite expectations of 1 to 2 days a week. #J-18808-Ljbffr",
-   "type": "",
-   "query": "SAP P2P in the last week",
-   "key": "saps4hanachangeleadp2plocalgovernment|lorien",
-   "firstSeen": "2026-10-28T11:18:34+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Talents By StudySmarter"
-   ]
-  },
-  {
-   "title": "Retail SAP MM/PTP Consultant — S/4HANA Expert",
-   "company": "Conexus",
-   "location": "Birmingham",
-   "pay": "",
-   "url": "https://talents.studysmarter.co.uk/companies/conexus/birmingham/retail-sap-mm-ptp-consultant-s-4hana-expert-36066788/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "",
-   "source": "Google Jobs · Talents By StudySmarter",
-   "sourceId": "0f2eLxbUhpjbh3YSAAAAAA==",
-   "snippet": "A leading consulting firm is searching for an experienced SAP MM / Procure-to-Pay Consultant in the West Midlands, UK. The role, which operates within a hybrid model, centers around optimizing procurement processes and supporting retail operations. Candidates should have strong experience in SAP MM / PTP, preferably with S/4HANA. A background in retail or fashion is essential, alongside skills in\nvendor management and stakeholder collaboration. Join us to drive efficiency in a dynamic environment.#J-18808-Ljbffr\nExperience: 3 years required",
-   "type": "",
-   "query": "S/4HANA Procurement in the last week",
-   "key": "retailsapmmptpconsultants4hanaexpert|conexus",
-   "firstSeen": "2026-10-28T11:18:34+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Talents By StudySmarter"
-   ]
-  },
-  {
-   "title": "SAP MM & P2P Lead S​/HANA Migration",
-   "company": "Matchtech",
-   "location": "Stevenage",
-   "pay": "£65,000-£90,000 per year",
-   "url": "https://www.learn4good.com/jobs/stevenage/uk/info_technology/5559994222/e/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "2026-10-25",
-   "source": "Google Jobs · Learn4Good",
-   "sourceId": "-vqs6KyjuyERKX37AAAAAA==",
-   "snippet": "Position: SAP MM & P2P Lead for S/4HANA Migration | Flexible Working\nMatchtech is seeking an experienced SAP Project Manager to lead MM configuration and design across the Procure-to-Pay (P2P) process during a global transformation from ECC6 to SAP S/4\nHANA. The position is Stevenage-based with 2–3 days on-site per week and involves collaboration with multinational Procurement teams and third-pa\nrty SI partners.\nThe role requires extensive SAP MM expertise, experience migrating ECC to S/4\nHANA, and a strong business-partner approach to Procurement.\nFor the SAP MM & P2P Lead for S/4\nHANA Migration | Flexible Working position at Matchtech, we are reviewing applications now.\nThis role, SAP MM & P2P Lead for S/4\nHANA Migration | Flexible Working at Matchtech, could be your next opportunity.\nAre you ready to take on the SAP MM & P2P Lead for S/4\nHANA Migration | Flexible Working role at Matchtech?",
-   "type": "",
-   "query": "SAP P2P in the last week",
-   "key": "sapmmp2pleadshanamigration|matchtech",
-   "firstSeen": "2026-10-28T11:18:34+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Learn4Good"
-   ]
-  },
-  {
-   "title": "SAP S​/HANA Migration Lead – MM​/P2P; Hybrid",
-   "company": "MBDA UK Ltd",
-   "location": "Stevenage",
-   "pay": "£63,000-£77,000 per year",
-   "url": "https://www.learn4good.com/jobs/stevenage/uk/info_technology/5559935236/e/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "2026-10-25",
-   "source": "Google Jobs · Learn4Good",
-   "sourceId": "aC5cL9alr3XOZlW8AAAAAA==",
-   "snippet": "Position: SAP S/4HANA Migration Lead – MM/P2P (Hybrid)\nMBDA UK is hiring an SAP MM Specialist to lead the Procure-to-Pay configuration and design across the MM module in a S/4\nHANA migration program. You will work with Procurement, Finance and Manufacturing colleagues, challenge non-standard requests to prefer SAP standard functionality, and help deliver the UK portion of a multinational rollout\n.\nThe role requires experience with ECC and S/4\nHANA, strong integration knowledge with FI, EWM, TM and GTS, and the ability to manage end-to-end changes in a\nWe have an opening for a SAP S/4\nHANA Migration Lead – MM/P2P (Hybrid) in Stevenage, England, United Kingdom within IT & Technology.\nWe are looking to fill the SAP S/4\nHANA Migration Lead – MM/P2P (Hybrid) position at MBDA UK Ltd in Stevenage, England, United Kingdom.\nThe SAP S/4\nHANA Migration Lead – MM/P2P (Hybrid) role at MBDA UK Ltd is now open for applications in Stevenage, England, United Kingdom.",
-   "type": "",
-   "query": "SAP P2P in the last week",
-   "key": "sapshanamigrationleadmmp2phybrid|mbda",
-   "firstSeen": "2026-10-28T11:18:34+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Learn4Good"
-   ]
-  },
-  {
-   "title": "P2P Delivery Lead - SAP Ariba, Hybrid, FTC",
-   "company": "Harvey Nash Group",
-   "location": "York",
-   "pay": "£55,000-£75,000 per year",
-   "url": "https://www.learn4good.com/jobs/york/uk/info_technology/5560054583/e/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "2026-10-25",
-   "source": "Google Jobs · Learn4Good",
-   "sourceId": "uCJ1DGNjS_13SturAAAAAA==",
-   "snippet": "Position: P2P Delivery Lead - SAP Ariba, Hybrid, FTC Mar 2027\nLocation: West Yorkshire\nHarvey Nash Group is recruiting for a Purchase To Pay specialist to support an SAP Ariba implementation on a fixed-term basis. Hybrid working in the United Kingdom, FTC to March 2027.\nExperience delivering P2P and Ariba is preferred; you’ll shape governance, risk, and rollout across the organisation. You will\npartner with Purchasing, Finance and business stakeholders to deliver end-to-end P2P processes, manage work streams, dependencies, and training, and support transition into business-as-usual\nThe following opportunity is for a P2P Delivery Lead - SAP Ariba, Hybrid, FTC Mar 2027 with Harvey Nash Group.\nWe aim to respond to suitable candidates as soon as possible.\nFull responsibilities and requirements are described in the listing above.\nLearn more about the P2P Delivery Lead - SAP Ariba, Hybrid, FTC Mar 2027 role in the description above.",
-   "type": "",
-   "query": "SAP P2P in the last week",
-   "key": "p2pdeliveryleadsaparibahybridftc|harveynash",
-   "firstSeen": "2026-10-28T11:18:34+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Learn4Good"
-   ]
-  },
-  {
    "title": "SAP GEBU Transformation CE Lead (24 Months FTC)",
    "company": "Ernst & Young",
    "location": "United Kingdom",
@@ -616,7 +464,7 @@
    "query": "SAP Business Analyst",
    "key": "sapgebutransformationcelead24monthsftc|ernstyoung",
    "firstSeen": "2026-10-30T11:22:37+00:00",
-   "lastSeen": "2026-12-11T21:55:02+00:00",
+   "lastSeen": "2026-12-12T20:41:35+00:00",
    "sources": [
     "Jooble"
    ]
@@ -635,28 +483,9 @@
    "query": "SAP Business Analyst",
    "key": "solarbessservicetechnicianaporsap|tesla",
    "firstSeen": "2026-10-22T10:08:24+00:00",
-   "lastSeen": "2026-12-11T21:55:02+00:00",
+   "lastSeen": "2026-12-12T20:41:35+00:00",
    "sources": [
     "Jooble"
-   ]
-  },
-  {
-   "title": "SAP MM & P2P Lead for S/4HANA Migration | Flexible Working",
-   "company": "Matchtech",
-   "location": "Stevenage",
-   "pay": "",
-   "url": "https://uk.jobrapido.com/jobpreview/7663159952873095168?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "2026-10-19",
-   "source": "Google Jobs · Jobrapido",
-   "sourceId": "hOgq3roM8hutAaaSAAAAAA==",
-   "snippet": "Matchtech is seeking an experienced SAP Project Manager to lead MM configuration and design across the Procure-to-Pay (P2P) process during a global transformation from ECC6 to SAP S/4HANA. The position is Stevenage-based with 2–3 days on-site per week and involves collaboration with multinational Procurement teams and third-party SI partners.\nThe role requires extensive SAP MM expertise, experien\nce migrating ECC to S/4HANA, and a strong business-partner approach to Procurement.\n#J-18808-Ljbffr",
-   "type": "",
-   "query": "SAP P2P in the last week",
-   "key": "sapmmp2pleadfors4hanamigrationflexibleworking|matchtech",
-   "firstSeen": "2026-10-28T11:18:34+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Jobrapido"
    ]
   },
   {
@@ -695,44 +524,6 @@
    "lastSeen": "2026-11-22T13:18:07+00:00",
    "sources": [
     "Jooble"
-   ]
-  },
-  {
-   "title": "IT&D SAP Business Process Owner, P2P - 12 month FTC (Slough, Berkshire, GB, SL1 1DT)",
-   "company": "Reckitt",
-   "location": "Henley-on-Thames",
-   "pay": "£36,000-£60,000 per year",
-   "url": "https://talents.studysmarter.co.uk/companies/reckitt/henley-on-thames/itd-sap-business-process-owner-p2p-12-month-ftc-slough-berkshire-gb-sl1-1dt-22501087/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "",
-   "source": "Google Jobs · Talents By StudySmarter",
-   "sourceId": "Dea8o-fit518gcj9AAAAAA==",
-   "snippet": "IT&D SAP Business Process Owner, P2P - 12 month FTC (Slough, Berkshire, GB, SL1 1DT)\nWe are Reckitt\nHome to the world's best loved and trusted hygiene, health, and nutrition brands. Our purpose defines why we exist: to protect, heal and nurture in the relentless pursuit of a cleaner, healthier world. We are a global team united by this purpose.Join us in our fight to make access to the highest q\nuality hygiene, wellness, and nourishment a right and not a privilege.\nInformation Technology & Digital\nIn IT and D, you'll be a force for good, whether you're championing cyber security, defining how we harness the power of technology to improve our business, or working with data to guide the innovation of consumer loved products.\nWorking globally across functions, you'll own your projects and process from start to finish, with the influence and visibility to achieve what needs to be done. And if you're willing to bring your ideas to the table, you'll get the support and investment to make them happen.\nYour potential will never be wasted. You'll get the space and support to take your development to the next level. Every day, there will be opportunities to learn from peers and leaders through working on exciting, varied projects with real impact. And because our work spans so many different businesses, from Research and Product Development to Sales, you'll keep learning exciting new approaches.\nAbout the role\nCould you turn complex SAP processes into a streamlined success? Do you thrive in transforming business workflows across diverse modules? Reckitt is searching for an SAP Business Process Owner like you; an innovative thinker armed with SAP expertise, ready to redefine efficiency in finance, supply chain, HR, and CRM. Embark on an exciting journey where your influence will be pivotal in advancing our global SAP landscape, ensuring our systems are future-ready.\nThis is a 12 month Fixed Term Contract where we need someone who is able to start in February 2026. Please also note this role requires international travel for 2 weeks at a time, roughly 4 times a year.\nYour responsibilities\n• SAP ECC implementation for a legacy JDE market covering procurement and accounts payable.\n• Prepare and coordinate for PTP UAT testing from requirements gathered during BCA stage.\n• Support super user during cutover and hypercare stage for SAP implementation liaising between market and central project team.\n• Review local process variations to standard model in alignment with principles defined by the Global Process Owners (GPO) and review by Global Business Services (GBS) as appropriate.\n• To minimise the number of ‘local’ process exceptions,\n• To drive change management activities required by global finance initiatives,\n• Provide process expertise to project teams re process in scope.\n• Point of escalation for any process related change request from deployment teams\n• Work with operating model & controls teams to ensure early identification of country variances to standard processes.\n• Work with country teams to drive the implementation of pre-requisites and alignment to operating model.\nThe experience we're looking for\n• Experience of a full lifecyle SAP ECC implementation\n• Experience of working in a complex, matrix organisation with a global scope. FMCG experience desirable but not essential.\n• Demonstrable knowledge understanding of End-to-End PTP process including ICO.\n• Understanding and knowledge of procurement master data and data migration for a SAP implementation.\n• Demonstrable ability to engage and manage different level stakeholders and multicultural audience/s through superior communication and presentation skills.\n• Proven ability to deal with and manage conflict.\n• Demonstrable ability to manage multi-layered project/s with inter-dependencies.\n• Project Mgmt., 6 Sigma qualifications desirable but not essential\n• In depth knowledge of SAP\n• Openess to business trips (4 times a year in blocks of 2 weeks at a time)\nThe skills for success\nAdvanced Analytics, Data Analytics, Project Management, Programme Management, Design Thinking, Digital Transformation, Change Management, Adoption, Technology Adoption Lifecycle, Stakeholder Relationship Management, Vendor Management, Outstanding Communication, stakeholder engagement.\nWhat we offer\nWith inclusion at the heart of everything we do, working alongside our four global Employee Resource Groups, we support our people at every step of their career journey, helping them to succeed in their own individual way.We invest in the wellbeing of our people through parental benefits, an Employee Assistance Program to promote mental health, and life insurance for all employees globally. We have a range of other benefits in line with the local market. Through our global share plans we offer the opportunity to save and share in Reckitt's potential future successes. For eligible roles, we also offer short-term incentives to recognise, appreciate and reward your work for delivering outstanding results. You will be rewarded in line with Reckitt's pay for performance philosophy.\nEquality\nWe recognise that in real life, great people don't always 'tick all the boxes'. That's why we hire for potential as well as experience. Even if you don't meet every point on the job description, if this role and our company feels like a good fit for you, we still want to hear from you.All qualified applicants will receive consideration for employment without regard to age, disability or medical condition; colour, ethnicity, race, citizenship, and national origin; religion, faith; pregnancy, family status and caring responsibilities; sexual orientation; sex, gender identity, gender expression, and transgender identity; protected veteran status; size or any other basis protected by appropriate law.\nExperience: 5 years required",
-   "type": "",
-   "query": "SAP P2P in the last week",
-   "key": "itdsapbusinessprocessownerp2p12monthftcsloughberkshiregbsl11dt|reckitt",
-   "firstSeen": "2026-10-04T11:05:33+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Talents By StudySmarter"
-   ]
-  },
-  {
-   "title": "SAP P2P Analyst - FICO​/MM Specialist, Hybrid",
-   "company": "VIQU IT Recruitment",
-   "location": "Plymouth",
-   "pay": "£54,000 per year",
-   "url": "https://www.learn4good.com/jobs/plymouth/uk/info_technology/5475870883/e/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "posted": "2026-09-17",
-   "source": "Google Jobs · Learn4Good",
-   "sourceId": "8J1NisXiVjLDWCRaAAAAAA==",
-   "snippet": "A leading recruitment agency is seeking an experienced SAP P2P Analyst for a hybrid role in the UK. This position requires strong hands-on expertise in SAP FICO and MM processes, supporting Procure-to-Pay operations within a large organization. You will be the key link between Procurement, Finance, and Technology. Ideal candidates should have in-house experience and excellent stakeholder engagemen\nt skills. A competitive salary of £54,000 plus bonus is offered.\nWe would love to welcome a new SAP P2P Analyst - FICO/MM Specialist, Hybrid UK to our organisation in England, United Kingdom. We would love to welcome a new SAP P2P Analyst - FICO/MM Specialist, Hybrid UK to our team in England, United Kingdom. For the SAP P2P Analyst - FICO/MM Specialist, Hybrid UK position at VIQU IT Recruitment, we are reviewing applications now.",
-   "type": "",
-   "query": "SAP P2P in the last week",
-   "key": "sapp2panalystficommspecialisthybrid|viquitrecruitment",
-   "firstSeen": "2026-10-04T11:05:33+00:00",
-   "lastSeen": "2026-10-28T11:18:34+00:00",
-   "sources": [
-    "Google Jobs · Learn4Good"
    ]
   }
  ]

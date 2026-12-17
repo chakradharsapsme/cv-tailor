@@ -1,18 +1,379 @@
 {
- "updated": "2026-12-16T15:56:19+00:00",
+ "updated": "2026-12-17T11:38:20+00:00",
  "sources": [
   "Jooble",
   "Google Jobs"
  ],
- "added": 0,
+ "added": 19,
  "errors": [],
  "usage": {
   "apify_month": "2026-10",
-  "apify_results": 144,
-  "apify_spent_usd": 0.25,
-  "jooble_requests": 77
+  "apify_results": 163,
+  "apify_spent_usd": 0.26,
+  "jooble_requests": 78
  },
  "jobs": [
+  {
+   "title": "IT Business Analyst Placement | Drive Digital Change",
+   "company": "Cummins",
+   "location": "Huddersfield",
+   "pay": "£22,000-£28,000 per year",
+   "url": "https://www.jobleads.com/gb/job/it-business-analyst-placement-drive-digital-change--huddersfield--e2b68f1420d98a2f0f8ab243d11fcd231?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-15",
+   "source": "Google Jobs · JobLeads",
+   "sourceId": "TiQJMzwlJSKYNsiPAAAAAA==",
+   "snippet": "Cummins Inc. is seeking an enthusiastic IT Business Analyst to join its Systems and IT team for the Cummins Emission Solutions business in Huddersfield, UK. This student placement begins in Summer 2027 and is intended for candidates eligible for a placement year.\nYou will analyse business needs, help improve processes, support IT projects and systems, assist with new system deployment and trainin\ng, and contribute to operational support and compliance.",
+   "type": "",
+   "query": "IT Business Analyst in the last week",
+   "key": "itbusinessanalystplacementdrivedigitalchange|cummins",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · JobLeads"
+   ]
+  },
+  {
+   "title": "IT Business Analyst Placement | Shape Smarter Systems",
+   "company": "Cummins Inc.",
+   "location": "Huddersfield",
+   "pay": "£22,000-£28,000 per year",
+   "url": "https://www.jobleads.com/gb/job/it-business-analyst-placement-shape-smarter-systems--huddersfield--e75cd92af2a268662a9d53bc70aabdd86?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-15",
+   "source": "Google Jobs · JobLeads",
+   "sourceId": "fIYTEryX2vuGXftcAAAAAA==",
+   "snippet": "Cummins Inc. is seeking an enthusiastic IT Business Analyst placement student to join its Systems and IT team for Cummins Emission Solutions in Huddersfield, UK. You will analyse business problems, improve processes, develop IT solutions and support projects throughout their lifecycle.\nThe role also involves maintaining systems, assisting with deployments, testing, end-user training, operational\nsupport and compliance activities.\nQualifications\n• Currently studying towards a degree in Computer Science, IT, or a STEM-related subject.\n• Show willingness to learn and adapt to new technologies and interest in technical and analytical development.\n• Basic SQL knowledge or software development experience is advantageous.\n• Be proactive, organised, able to manage own workload and balance multiple tasks and projects.\n• Have effective communication and interpersonal skills and explain complex technical concepts clearly.\nResponsibilities\n• Analyse business problems and support business process improvement initiatives.\n• Identify, design, evaluate and develop IT solutions for business stakeholders.\n• Support and lead IT projects through different stages of the project lifecycle.\n• Maintain existing IT systems and understand their interaction with business processes.\n• Assist with deployment of new IT systems, including testing, implementation support and end-user training.\n• Provide operational IT support and assist with compliance, internal controls and reporting.",
+   "type": "",
+   "query": "IT Business Analyst in the last week",
+   "key": "itbusinessanalystplacementshapesmartersystems|cummins",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · JobLeads"
+   ]
+  },
+  {
+   "title": "Business Analyst (SC Cleared) Business Analyst - Contract Opportunity",
+   "company": "Sanderson Recruitment",
+   "location": "London",
+   "pay": "",
+   "url": "https://www.itjobboard.co.uk/job/16957351/business-analyst-sc-cleared-business-analyst-contract-opportunity/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-15",
+   "source": "Google Jobs · IT Job Board",
+   "sourceId": "G51cIsJ_Dmrr3gfHAAAAAA==",
+   "snippet": "Business Analyst - Contract Opportunity\nRate: 430 per day\nLocation: London - 2 days per week onsite\nEngagement: Contract\nRole Overview\nWe are seeking an experienced Business Analyst to support a programme of work focused on requirements definition, data mapping and impact assessment.\nThe successful candidate will work closely with technical Subject Matter Experts (SMEs) and wider delivery teams\nto define and elaborate requirements, undertake data mapping activities using Atlas, and assess the impact of proposed changes across the programme.\nThe role will require strong analytical skills, stakeholder engagement and the ability to translate technical information into clear, actionable business requirements and delivery plans.\nKey Responsibilities\n• Lead requirements definition and elaboration, ensuring business and technical requirements are clearly understood and documented.\n• Work closely with technical SMEs to gather, analyse and validate requirements.\n• Undertake data mapping activities using Atlas, ensuring accurate mapping and alignment across relevant systems and processes.\n• Conduct impact assessments to understand the implications of proposed changes across pipeline, engineering and visualisation workstreams.\n• Engage with stakeholders and technical teams to identify dependencies, risks and potential delivery challenges.\n• Use the Microsoft Office suite to support requirements documentation, analysis, reporting and stakeholder engagement.\n• Ensure requirements are aligned with wider programme objectives and technical delivery considerations.\n• Support the development, review and approval of delivery plans.\n• Communicate findings, recommendations and potential impacts to relevant stakeholders.\nEssential Skills and Experience\n• Proven experience working as a Business Analyst within complex technical or transformation environments.\n• Strong requirements definition and elaboration experience.\n• Experience undertaking data mapping activities, ideally using Atlas.\n• Ability to conduct impact assessments across multiple technical workstreams.\n• Experience engaging with technical SMEs and translating technical information into clear requirements.\n• Strong working knowledge of the Microsoft Office suite.\n• Experience supporting delivery planning and securing stakeholder approval.\n• Excellent analytical, documentation and stakeholder management skills.\nKey Areas of Focus\n• Requirements Definition: Working with technical SMEs to define, elaborate and document business and technical requirements.\n• Data Mapping: Using Atlas to undertake data mapping and support alignment across relevant systems and processes.\n• Impact Assessment: Assessing the impact of changes across pipeline, engineering and visualisation, supporting the approval of delivery plans.\nContract Details\n• 430 per day.\n• 2 days per week onsite in London.\n• Contract opportunity.\nReasonable Adjustments:\nRespect and equality are core values to us. We are proud of the diverse and inclusive community we have built, and we welcome applications from people of all backgrounds and perspectives. Our success is driven by our people, united by the spirit of partnership to deliver the best resourcing solutions for our clients.\nIf you need any help or adjustments during the recruitment process for any reason, please let us know when you apply or talk to the recruiters directly so we can support you.",
+   "type": "",
+   "query": "IT Business Analyst in the last week",
+   "key": "businessanalystscclearedbusinessanalystcontractopportunity|sandersonrecruitment",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · IT Job Board"
+   ]
+  },
+  {
+   "title": "Technical Business Analyst: Digital Excellence & AI Enablement",
+   "company": "Capgemini Invent",
+   "location": "Manchester",
+   "pay": "£60,000-£90,000 per year",
+   "url": "https://www.jobleads.com/gb/job/technical-business-analyst-digital-excellence-ai-enablement--manchester--e0cc93a70a4734459235b159903e9b116?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-15",
+   "source": "Google Jobs · JobLeads",
+   "sourceId": "ILX5A1hfudJOk1hnAAAAAA==",
+   "snippet": "Capgemini Invent UK is seeking a Technical Business Analyst to join the Digital Excellence community. You will bridge business needs with technology, shape technical features, and contribute to secure, scalable solutions across client projects.\nThe role offers hybrid working, opportunities to work on high-profile transformations, and access to extensive training and certification programs. Applic\nants should have active SC clearance and experience with data analytics tools.\nQualifications\n• Active SC (Security Check) clearance or eligible to gain it.\n• Experience in the technical design and development of technology-based products.\n• Experience in data analysis, data modelling, and data visualisation tools (SQL, Excel, Tableau, PowerBI).\n• Ability to facilitate end-to-end delivery across Scrum, SAFe and Waterfall.\n• Experience across Public Sector, Utilities, Financial Services, Consumer or Retail is desirable.\nResponsibilities\n• Translate business objectives into technical features and user stories.\n• Leverage IT Delivery Frameworks and DevOps practices to enable CI/CD pipelines.\n• Conduct system and data analysis to identify improvements and inform decisions.\n• Support product roadmap, prioritisation, and backlog refinement with cross-functional teams.\n• Manage end-to-end delivery from research and solution design through to development, testing and release.",
+   "type": "",
+   "query": "IT Business Analyst in the last week",
+   "key": "technicalbusinessanalystdigitalexcellenceaienablement|capgeminiinvent",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · JobLeads"
+   ]
+  },
+  {
+   "title": "Senior SAP Business Analyst",
+   "company": "Gazelle Global",
+   "location": "Windsor",
+   "pay": "",
+   "url": "https://uk.linkedin.com/jobs/view/senior-sap-business-analyst-at-gazelle-global-4500737557?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-15",
+   "source": "Google Jobs · LinkedIn",
+   "sourceId": "2PnsNGPkoygnv3hMAAAAAA==",
+   "snippet": "We're looking for an experienced Senior SAP Business Analyst to join a major SAP transformation programme in Windsor. This is an excellent opportunity to play a key role in a strategic SAP ECC to S/4HANA migration, helping shape the future operating model and define the roadmap for a complex business transformation.\nYou'll work closely with business stakeholders, Global Process Owners, SAP consul\ntants and solution architects, leading discovery activities and assessing existing processes against the target S/4HANA environment.\nA key focus will be identifying opportunities for standardisation, understanding business requirements and supporting the development of a robust migration business case.\nKey Skills & Experience:\n• Hands-on experience supporting SAP ECC to S/4HANA migration programmes.\n• Strong functional knowledge of SAP Finance (FI/CO), Plant Maintenance (PM) and Materials Management (MM).\n• Experience leading business process discovery and requirements workshops.\n• Strong fit-gap analysis and AS-IS / TO-BE process mapping capabilities.\n• Understanding of SAP data migration, mapping and reconciliation.\n• Experience analysing SAP integrations and system dependencies.\n• Ability to produce BRS documentation, process maps and requirements traceability matrices.\n• Experience engaging business stakeholders, SMEs and Global Process Owners.\n• This is a 6-month contract, with hybrid working and an initial requirement to attend the Windsor office one day per week.\nFor more information or to apply directly, please email I review applications daily and will contact shortlisted candidates as quickly as possible.",
+   "type": "",
+   "query": "SAP Business Analyst in the last week",
+   "key": "seniorsapbusinessanalyst|gazelleglobal",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · LinkedIn"
+   ]
+  },
+  {
+   "title": "SAP Systems Analyst",
+   "company": "Hackajob Ltd",
+   "location": "Manchester",
+   "pay": "",
+   "url": "https://diversitydashboard.co.uk/jobs/sap-systems-analyst-city-manchester/3120787046-2/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-15",
+   "source": "Google Jobs · Diversity Dashboard",
+   "sourceId": "11gx6r_cbZWLyUA8AAAAAA==",
+   "snippet": "Our client is a UK airports group.\nHybrid SAP Systems Analyst role in Manchester. Help migrate from SAP ECC to S/4HANA Private Cloud on a 2-year fixed term contract, for our client, a UK airports group.\nThe role\n• Contribute to fit-to-standard workshops across Finance and Procurement processes click apply for full job details",
+   "type": "",
+   "query": "SAP Business Analyst in the last week",
+   "key": "sapsystemsanalyst|hackajob",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · Diversity Dashboard"
+   ]
+  },
+  {
+   "title": "Senior SAP S/4HANA Transformation Business Analyst",
+   "company": "Gazelle Global Consulting Limited",
+   "location": "England",
+   "pay": "£65,000-£95,000 per year",
+   "url": "https://www.jobleads.com/gb/job/senior-sap-s-4hana-transformation-business-analyst--windsor--e547ea752325108a79a754cdb35796e43?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-15",
+   "source": "Google Jobs · JobLeads",
+   "sourceId": "ZchGYPqFoci9-yCvAAAAAA==",
+   "snippet": "Gazelle Global Consulting Limited is seeking an experienced Senior SAP Business Analyst for a major SAP transformation programme in Windsor. The role supports a strategic SAP ECC to S/4HANA migration, helping shape the future operating model and define the roadmap for a complex business transformation.\nYou will lead discovery and assess current processes, identify standardisation opportunities, c\nlarify requirements and support the migration business case.",
+   "type": "",
+   "query": "SAP Business Analyst in the last week",
+   "key": "seniorsaps4hanatransformationbusinessanalyst|gazelleglobalconsulting",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · JobLeads"
+   ]
+  },
+  {
+   "title": "Business Analyst/ SQL Tester",
+   "company": "Latcom plc",
+   "location": "Leeds",
+   "pay": "",
+   "url": "https://uk.jooble.org/rjdp/-5621750563329865754?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-14",
+   "source": "Google Jobs · Jooble",
+   "sourceId": "e7hY8wBwpDIR3FlHAAAAAA==",
+   "snippet": "Business Application Test Analyst required.\nLocation: East of Leeds - fully office-based, five days per week\nWe are recruiting a Business Application Test Analyst to support, maintain and improve our client’s business applications, integrations and digital platforms.\nCombining application support, testing and business analysis, you will work with business stakeholders, project teams and third-par\nty suppliers across more than 30 business-critical systems.\nApplication testing must be a key strength, particularly across billing systems, CRM platforms, customer portals and business processes.\nYou must be able to attend the office five days per week. Provide second-line support for business-critical applications and integrations.\n• Gather, analyse and document business requirements, producing process maps and user stories.\n• Review business and technical requirements to ensure they are clear and testable.\n• Plan and execute functional, regression, integration, smoke, end-to-end and user acceptance testing (UAT).\n• Record and track defects using Azure DevOps and other defect management tools.\n• Previous business application support experience.\n• Strong practical application testing experience.\n• Experience planning and executing testing and UAT.\n• Azure DevOps.\n• APIs and business integrations.\n• SQL.\n• Agile and ITIL experience.\n• A Business Analysis qualification.\nGENUS, TMAto, customer and broker portals, Azure DevOps, Microsoft 365, Pipedrive, GitHub, reporting platforms, business integrations and APIs.\nTo apply, please submit your CV highlighting your application support, testing and UAT experience. You must live within commuting distance of the office east of Leeds",
+   "type": "",
+   "query": "IT Business Analyst in the last week",
+   "key": "businessanalystsqltester|latcom",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · Jooble"
+   ]
+  },
+  {
+   "title": "SAP Systems Analyst",
+   "company": "Crisp Recruitment Ltd",
+   "location": "Hatfield",
+   "pay": "£48,000-£50,000 per year",
+   "url": "https://uk.linkedin.com/jobs/view/sap-systems-analyst-at-crisp-recruitment-ltd-4499971739?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-14",
+   "source": "Google Jobs · LinkedIn",
+   "sourceId": "8NMBCCkTayZUbOu4AAAAAA==",
+   "snippet": "Job Title: SAP Systems Analyst (S/4 HANA)\nSalary: £48,000 - £50,000\nBenefits: Excellent benefits package, hybrid working, ongoing professional development\nDuration 18 month contract\nLocation: Welwyn garden city\nHours: Monday-Friday\nWhat you want to know about this employer\n• Join a globally market leader, recognised engineering and technology organisation with a reputation for innovation, q\nuality and investing in its people\n• Be part of a collaborative IT team where you'll work on business-critical SAP projects, influence system improvements and support the rollout of new technologies across the UK and Ireland\nPurpose of the role\nWe're looking for an experienced SAP Systems Analyst to take ownership of SAP S/4 HANA Sales & Distribution applications, supporting both day-to-day operations and exciting business transformation projects.\nWorking closely with business stakeholders, IT teams and third-party partners, you'll analyse business requirements, deliver SAP solutions, support project delivery and help drive continuous improvement across the organisation\nWhat you'll be doing.\n• Analyse business requirements and translate them into effective SAP S/4 HANA solutions\n• Lead and support end-to-end SAP projects, ensuring milestones and project objectives are achieved\n• Work closely with business users, IT teams and third-party suppliers to deliver system enhancements\n• Manage User Acceptance Testing (UAT), training plans and project communications\n• Monitor project risks, timelines and resources while supporting continuous improvement within the PMO\n• Provide ongoing SAP support and act as a trusted advisor on system functionality and future developments\nWhat we're looking for\n• 4-5 years' SAP experience with end-to-end project lifecycle delivery\n• Strong knowledge of SAP S/4 HANA, particularly Sales & Distribution (SD), with Finance experience also beneficial\n• Working knowledge of SAP Fiori, with SAP BW reporting and Roles & Authorisations advantageous\n• Excellent stakeholder management and communication skills\n• A proactive problem solver with strong analytical skills and the ability to manage multiple projects\nThank you for your interest in this vacancy, advertised by CRISP Recruitment acting as an employment agency/business. Your application will be considered alongside others, and we will contact you within three working days if you are shortlisted",
+   "type": "",
+   "query": "SAP Business Analyst in the last week",
+   "key": "sapsystemsanalyst|crisprecruitment",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · LinkedIn"
+   ]
+  },
+  {
+   "title": "SAP FICO Functional Business Analyst",
+   "company": "JCB",
+   "location": "Rocester",
+   "pay": "",
+   "url": "https://uk.jobrapido.com/jobpreview/8576138625543045120?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-14",
+   "source": "Google Jobs · Jobrapido",
+   "sourceId": "jQmqD_KMQvsc9feMAAAAAA==",
+   "snippet": "Salary: Competitive Salary. Contract Type: Full Time. Working Pattern: Permanent. Hours: 39.0.\nAbout the role\nThis role involves resolving day-to-day FICO SAP issues via help desk tickets, managing EDI and IDoc configurations, and providing training and support to key users. Working closely with project teams, as an analyst you’ll contribute to testing, data migration, and expanding SAP’s busines\ns use. With hands‑on experience across core FICO modules—such as FI-GL, FI-AP, FI-AR, FI-AA, CO-CCA, CO-PCA, and CO-PC—you’ll ensure smooth integration with other SAP modules and supports complex financial operations including VAT and tax accounting. Ideal for professionals with a strong understanding of end-to-end finance processes in manufacturing or automotive environments.\nWhat does this role involve day to day?\n• Resolve FICO related SAP queries through help desk tickets.\n• SAP EDI and IDoc Configuration, Monitoring and Error Resolution.\n• Support and training of SAP key users.\n• Work within the SAP project team, delivering testing, training and data migration.\n• Expand business use of SAP to the benefit of the JCB business.\n• Drive continuous improvements through SAP (delivering changes, mini projects and enhancements).\nThis will be suited to you if...\n• You've experience in core SAP FICO Modules: FI-AP, FI-AR, FI-AA, FI-GL, FI-Bank Accounting, CO-PCA, CO-CCA, CO-IO, CO-PC.\n• You've experience in VAT Declarations, Profit and Tax Differences Accounting.\n• You've understanding of FICO Integration and Configuration within other SAP Modules: SD, MM, WM, PP, QM, APO, WTY, VMS.\n• You can demonstrate a broad and detailed knowledge of End-to-End Business Processes for FI/CO, preferably in a manufacturing or automotive environment.\nWhat’s in it for you?\n• competitive salary, 33 days’ holiday and access to our company pension.\n• onsite gym, in‑house doctor and dentist.\n• ULEV car scheme available for our employees.\n• JCB Rewards Hub, which gives you discounts with high street retailers.\n• Cycle to Work Scheme.\nWe value diversity and welcome applications from candidates from all backgrounds\nWe value diversity and welcome applications from candidates from all backgrounds.\nWe’re committed to ensuring our recruitment process is fair and inclusive\nWe’re committed to ensuring our recruitment process is fair and inclusive.\nIf you face any accessibility challenges with your online application and require additional support, you have the option of speaking to a member of our Resourcing Team who can support you to complete an application in an alternative format.\nRecruitment Agencies\nJCB does not accept any speculative approaches to present candidates for advertised vacancies.\nThis role offers hands‑on exposure to real-world SAP FICO projects.\n#J-18808-Ljbffr",
+   "type": "",
+   "query": "SAP Business Analyst in the last week",
+   "key": "sapficofunctionalbusinessanalyst|jcb",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · Jobrapido"
+   ]
+  },
+  {
+   "title": "SAP Systems Analyst – S/4HANA Transformation",
+   "company": "MAG (Airports Group)",
+   "location": "Manchester",
+   "pay": "",
+   "url": "https://uk.jobrapido.com/jobpreview/2184238278385860608?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-14",
+   "source": "Google Jobs · Jobrapido",
+   "sourceId": "IUpB1cERHhC9x0dXAAAAAA==",
+   "snippet": "Why MAG?\nAt MAG we provide the airport facilities and travel services that people need to connect with the world. As the largest UK owned airport operator, we serve over 60 million passengers a year from Manchester, London Stansted, and East Midlands Airports. With over 270 destinations across the globe, our businesses not only bring people together but also support the prosperity of the regions\nin which we operate.\nSustainability is one of our core values, and it shapes everything we do. We're committed to protecting the environment and supporting our local communities through decarbonisation, skills and employment programmes, and community engagement initiatives.\nAt MAG, we recognise that creating a first‑class journey for our customers starts by creating a first‑class career journey for our colleagues. We are committed to building inclusive environments in which our people can thrive.\nYou'll also have access to some great benefits including:\n• Bonus scheme\n• 10% company contribution pension\n• 25 days holiday plus bank holidays\n• Free onsite parking\n• Subsidised public transport\n• Huge range of company discounts\n• 2 volunteering days per year\n• Free Virtual GP service, available 24 hours a day, 7 days a week\n• Care Concierge service\nThe Role\nAs a SAP Systems Analyst, you'll play a key role in MAG's ambitious Finance Transformation Programme as we migrate from SAP ECC to S/4HANA Private Cloud. Working within our Technology team, you'll help shape and deliver a modern SAP Finance and Procurement landscape, supporting core S/4HANA functionality alongside integrated solutions including Concur, Ariba and BlackLine. You'll work closely with Finance colleagues, Product teams, Solution Architects and implementation partners to ensure our future SAP ecosystem delivers the capabilities, controls and efficiencies required to support MAG's long‑term strategy.\nYou’ll be involved throughout the full programme lifecycle, from fit‑to‑standard workshops and solution design through to testing, go‑live and post‑implementation stabilisation. This is a hands‑on role for someone who enjoys solving business challenges through technology, challenging design assumptions and ensuring high‑quality SAP solutions are delivered. As the programme progresses, you’ll become a trusted technology partner to Finance and Procurement stakeholders, helping to optimise processes, improve user experience and drive continuous improvement across the SAP landscape.\nYour Responsibilities Will Include:\n• Contributing to fit‑to‑standard workshops across Finance and Procurement processes.\n• Reviewing and constructively challenging configuration designs and functional specifications produced by implementation partners.\n• Taking ownership of defined areas of the SAP solution and ensuring design quality throughout delivery.\n• Supporting integration design across S/4HANA, Concur, Ariba and BlackLine.\n• Gathering, analysing and documenting business and technical requirements.\n• Participating in integration testing and User Acceptance Testing activities.\n• Creating realistic test scenarios that reflect end‑to‑end Finance and Procurement processes.\n• Supporting end‑user training and business readiness activities.\n• Assisting with go‑live, hypercare and stabilisation activities.\n• Identifying opportunities to improve processes and enhance the effectiveness of the SAP Finance landscape.\nWhat Will Make You Successful in the Role?\nYou’ll bring functional SAP expertise together with strong analytical and stakeholder management skills. You’ll be comfortable working in a transformation environment and able to bridge the gap between business requirements and technology solutions.\nWe’re looking for someone with:\n• Hands‑on SAP S/4HANA configuration experience across Finance and Procurement processes.\n• Strong understanding of the Universal Journal and the key differences between ECC and S/4HANA.\n• Experience of at least one full SAP implementation lifecycle from discovery through to go‑live.\n• Experience supporting period‑end and year‑end close activities within a live SAP environment.\n• Experience reviewing and challenging solution designs and functional specifications.\n• Knowledge of at least two of the following solutions: Concur, Ariba or BlackLine.\n• Strong business analysis and systems analysis capability.\n• Excellent communication skills and the ability to work effectively with both technical and non‑technical stakeholders.\n• Strong problem‑solving, documentation and critical‑thinking skills.\nIt Would Be Great (But Not Essential) If You Also Have:\n• Experience across Concur, Ariba and BlackLine.\n• Knowledge of SAP Group Reporting.\n• Experience working within a RISE with SAP or S/4HANA Private Cloud environment.\n• Understanding of Clean Core principles and SAP extensibility approaches.\n• Experience with parallel accounting and multi‑ledger configurations.\n• Exposure to embedded analytics and Finance reporting within S/4HANA.\n• SAP S/4HANA certification in Finance, FICO or related modules.\n#J-18808-Ljbffr",
+   "type": "",
+   "query": "SAP Business Analyst in the last week",
+   "key": "sapsystemsanalysts4hanatransformation|magairports",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · Jobrapido"
+   ]
+  },
+  {
+   "title": "Senior Data & SAP Transformation Business Analyst",
+   "company": "Ventula Consulting Ltd.",
+   "location": "Reading",
+   "pay": "£85,000-£111,000 per year",
+   "url": "https://www.jobleads.com/gb/job/senior-data-sap-transformation-business-analyst--reading--e79d3c218ffc27668803625b04637fc9c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-14",
+   "source": "Google Jobs · JobLeads",
+   "sourceId": "TrqOLh-BB0h88Z9OAAAAAA==",
+   "snippet": "Ventula Consulting Ltd. is seeking a highly experienced Senior Business Analyst to support a major transformation programme in the utilities sector. The role focuses on improving data, systems, processes and reporting for Project, Programme and Portfolio Management in a complex, asset-intensive environment.\nYou will work with business and technical stakeholders, lead discovery activities and turn\nbusiness requirements into data and technology solutions.",
+   "type": "",
+   "query": "SAP Business Analyst in the last week",
+   "key": "seniordatasaptransformationbusinessanalyst|ventulaconsulting",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · JobLeads"
+   ]
+  },
+  {
+   "title": "Senior Information Technology Business Analyst",
+   "company": "Randstad Digital",
+   "location": "Leeds",
+   "pay": "£65,000-£72,000 per year",
+   "url": "https://www.jobleads.com/gb/job/senior-information-technology-business-analyst--leeds--ea65f5c3dcb5fb225f7dce974e9bb10fc?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-12",
+   "source": "Google Jobs · JobLeads",
+   "sourceId": "Sd7aeKPCvLy80dMvAAAAAA==",
+   "snippet": "Randstad Digital is seeking a Senior IT Business Analyst in Leeds to become a strategic IT business partner to senior stakeholders. The role is hybrid, combining office work with extensive home-working options to support work/life balance.\nYou will work with functional leaders to shape an IT roadmap aligned with business strategy, leading analysis from problem definition and business cases throug\nh requirements, implementation, go-live and business change.\nQualifications\n• Strong track record as a Business Analyst focused on software implementation and integration.\n• Strong commercial focus and business acumen to find solutions aligned with business needs and strategy.\n• Experience implementing off-the-shelf software products such as CRM, ERP and business applications.\n• Experience leading end-to-end project analysis, shaping direction and taking ownership of outcomes.\n• Experience writing business cases and assessing benefits realisation.\n• Experience with Waterfall and Agile methodologies.\n• Experience in a large, complex organisation is advantageous.\nResponsibilities\n• Partner with functional leaders to understand their strategy and help create an IT roadmap.\n• Work end to end on problem definition, business cases, requirements analysis, implementation, go-live and business change.",
+   "type": "",
+   "query": "IT Business Analyst in the last week",
+   "key": "seniorinformationtechnologybusinessanalyst|randstaddigital",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · JobLeads"
+   ]
+  },
+  {
+   "title": "Senior Technology Modernisation Business Analyst",
+   "company": "Inspire People",
+   "location": "Leeds",
+   "pay": "£51,750-£63,250 per year",
+   "url": "https://talents.studysmarter.co.uk/companies/inspire-people/leeds/senior-technology-modernisation-business-analyst-65895876/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-12",
+   "source": "Google Jobs · Talents By StudySmarter",
+   "sourceId": "mQJu53RidnPkPgoSAAAAAA==",
+   "snippet": "Bank of England is seeking experienced Business Analysts to support its Technology Modernisation portfolio across critical transformation projects.\nYou will produce requirements documentation and other BA artefacts, facilitate workshops and translate business needs into clear solutions.\nThe 21-month fixed-term contract offers a base salary up to £65,000, an 8% benefits allowance, a discretionary\n10–25% bonus, pension, private medical insurance and 25 days’ annual leave.",
+   "type": "",
+   "query": "IT Business Analyst in the last week",
+   "key": "seniortechnologymodernisationbusinessanalyst|inspirepeople",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · Talents By StudySmarter"
+   ]
+  },
+  {
+   "title": "SAP Business Analyst",
+   "company": "Anglian Water",
+   "location": "Lincolnshire",
+   "pay": "",
+   "url": "https://uk.jobrapido.com/jobpreview/7718618649363218432?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-11",
+   "source": "Google Jobs · Jobrapido",
+   "sourceId": "gDNwiShGVi0ljZgLAAAAAA==",
+   "snippet": "Early-career-friendly BA role on Anglian Water's SAP Evolution Programme, with exposure to S/4HANA and related systems. Pay starts from 42,500 pounds; applications close December 23, 2026.\nResponsibilities\n• Run and support workshops to capture business needs\n• Document functional and non-functional requirements\n• Support process mapping and analysis\n• Help define how systems and services should w\nork for the water, recycling and operations teams\n• Support testing and confirm solutions meet agreed requirements\n• Analyze data and report findings\nRequirements\n• Business analysis experience, or related experience in project delivery, process improvement or change\n• Ability to communicate with a range of stakeholders\n• Structured analysis and problem solving\n• Clear documentation of processes and requirements\n• Good workload management and quick learning\n• Collaboration with technical and non-technical teams\nNice to have\n• Business analysis experience\n• Process mapping techniques\n• Technology or business change project experience\n• Exposure to SAP or S/4HANA\nBenefits\n• Private healthcare\n• 26 days leave plus bank holidays\n• Hybrid working\n• Pension with matched contributions up to 7%\n• Life assurance\n• Annual bonus\n#J-18808-Ljbffr",
+   "type": "",
+   "query": "SAP Business Analyst in the last week",
+   "key": "sapbusinessanalyst|anglianwater",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · Jobrapido"
+   ]
+  },
+  {
+   "title": "Data Business Analyst, SAP S/4HANA Transformation",
+   "company": "Korn Ferry Executive Search",
+   "location": "United Kingdom",
+   "pay": "",
+   "url": "https://jobs.accaglobal.com/job/14311899/data-business-analyst-sap-s-4hana-transformation/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-11",
+   "source": "Google Jobs · ACCA Careers - ACCA Global",
+   "sourceId": "Lg8hz_KYObBJEXkMAAAAAA==",
+   "snippet": "Contract | Outside IR35 | c.£400 per day | 6 months initial, two-year programme | UK-based, mainly remote with occasional travel\nA global pharmaceutical business is running a major SAP S/4HANA transformation and is building its own data governance capability from the ground up. We're looking for a hands-on Data Governance BA who has done this before: someone who has set up data governance where n\none existed and got it running day to day.\nThis isn't a strategy or framework-writing role. Much of today's data management is manual, and the aim is a simple, practical MDG process the business will actually use. You'll be the person who makes that happen.\nWhat you'll do\n• Set up data ownership and stewardship: identify owners, agree responsibilities and get people to take them on\n• Start and run governance forums and approval routines\n• Write the playbooks, procedures, standards and data quality rules people follow day to day\n• Set up issue management: logging, finding the owner, escalating and closing data quality issues\n• Keep owner and steward registers, trackers and readiness reporting up to date\n• Work with business readiness and change teams so new processes are adopted\n• Hand processes over to BAU and shared services teams so they keep running after the programme\nEssential\n• Proven experience setting up data governance from scratch and getting it running. You'll need to describe what you put in place first, who you got to own what, and what was still running when you left.\n• Solid business analysis skills: workshops, documentation and stakeholder management\n• Hands-on data quality or master data experience\n• Clear, plain-English communication with non-technical business users\nDesirable\n• SAP master data or SAP MDG (or a similar workflow tool)\n• Experience on a large ERP or S/4HANA transformation\n• Pharmaceutical, life sciences or another regulated environment\n• Experience handing processes over to BAU or shared services\nAbout Korn Ferry\nKorn Ferry unleashes potential in people, teams, and organizations. We work with our clients to design optimal organization structures, roles, and responsibilities. We help them hire the right people and advise them on how to reward and motivate their workforce while developing professionals as they navigate and advance their careers. To learn more, please visit Korn Ferry at www.Kornferry.com",
+   "type": "",
+   "query": "SAP Business Analyst in the last week",
+   "key": "databusinessanalystsaps4hanatransformation|kornferryexecutivesearch",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · ACCA Careers - ACCA Global"
+   ]
+  },
+  {
+   "title": "Senior Business Analyst (Cryptography Assurance Lab) - Cheshire",
+   "company": "FDM Group",
+   "location": "Manchester",
+   "pay": "",
+   "url": "https://uk.indeed.com/viewjob?jk=164a11308fc5ad2b&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-10",
+   "source": "Google Jobs · Indeed",
+   "sourceId": "0PeLAI8Fn3zkCfyXAAAAAA==",
+   "snippet": "About The Role\nFDM is a global business and technology consultancy seeking a Senior Business Analyst to work for a leading financial services client. This is a contract starting January 2027 and running to December 2028. This is a hybrid role based in Knutsford, Cheshire, with at least one day a week on site.\nOur client is establishing a cryptography test and assurance lab ahead of a vendor-prod\nuct proof of concept. You'll work alongside the Project Manager to shape and document the lab and the POC. As an FDM consultant, you'll be forward deployed into the client's team, working on site with them in Knutsford alongside their technical specialists and senior stakeholders.\nResponsibilities:\n• Define and support proof of concept scope, testing and acceptance activities.\n• Develop visions, requirements, scope and operational documentation.\n• Produce test documentation, readiness guides, process and transition materials.\n• Support governance reporting.\n• Work with vendors, technical SMEs and senior stakeholders.\nAbout You\n• Experienced senior Business Analyst who can work closely with Project Managers and own deliverables beyond traditional business analysis.\n• Confident working with technical SMEs, vendors and senior stakeholders on complex programmes.\n• Experience with proofs of concept, testing and acceptance.\n• Technical lab, test environment or hardware and software integration exposure.\n• Strong documentation and operational readiness skills.\n• Cryptography or security testing experience is desirable.\nAbout Us\nFDM is an award-winning global leader in tech and business talent solutions, backed by more than 35 years of industry experience. We have centres across Europe, North America, and Asia-Pacific, and a global workforce of over 2500 employees. FDM has shown exponential growth throughout the years, firmly establishing itself as an award-winning employer, currently listed on the FTSE4Good Index and as a 2026 Financial Times UK ‘Best Employer’.\nDiversity and Inclusion\nFDM Group is an equal opportunity employer, and all qualified applicants will receive consideration for employment without regard to race, colour, religion, sex, sexual orientation, national origin, age, disability, veteran status or any other status protected by federal, provincial or local laws.\nWhy join us\n• Career coaching, mentoring and access to upskilling throughout your entire FDM career\n• Assignments with global companies and opportunities to work abroad\n• Opportunity to re-skill and up-skill into new areas, develop non-linear career paths and build a skillset within your field\n• Annual leave and work-place pension\n• X\n• LinkedIn\n• WhatsApp\n• Email",
+   "type": "",
+   "query": "IT Business Analyst in the last week",
+   "key": "seniorbusinessanalystcryptographyassurancelabcheshire|fdm",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · Indeed"
+   ]
+  },
+  {
+   "title": "Hybrid Business Analyst, Driving Digital & Process Change",
+   "company": "Avnet, Inc.",
+   "location": "Leeds",
+   "pay": "£51,750-£63,250 per year",
+   "url": "https://talents.studysmarter.co.uk/companies/avnet-inc/leeds/hybrid-business-analyst-driving-digital-process-change-65702796/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-10",
+   "source": "Google Jobs · Talents By StudySmarter",
+   "sourceId": "ddwMTEBtshHZ_TWrAAAAAA==",
+   "snippet": "Farnell, an Avnet company, is seeking a Business Analyst in Leeds to work across business functions and delivery teams.\nYou will clarify problems, shape solutions and turn business needs into clear, testable requirements, supporting Agile, Waterfall and hybrid initiatives from discovery through implementation.\nThe role covers workshops, stakeholder collaboration, requirements and impact analysis\n, solution validation and continuous improvement.",
+   "type": "",
+   "query": "IT Business Analyst in the last week",
+   "key": "hybridbusinessanalystdrivingdigitalprocesschange|avnet",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · Talents By StudySmarter"
+   ]
+  },
+  {
+   "title": "Senior IT Business Analyst",
+   "company": "Sentinel",
+   "location": "Anywhere",
+   "pay": "",
+   "url": "https://uk.linkedin.com/jobs/view/senior-it-business-analyst-at-sentinel-4498775044?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "posted": "2026-12-10",
+   "source": "Google Jobs · LinkedIn",
+   "sourceId": "KIpj6EmWOJ-w3WBnAAAAAA==",
+   "snippet": "Delivery Lead / Senior Business Analyst – Operations Transformation, Content Operations\n6 Month Contract (with possible extension)\n£600-£700 per day outside IR35 - depending on experience\nFully remote (UK) or hybrid working (Oxford)\nSentinel is working with an international academic publisher that is transforming its content operations business. The programme will modernise how content is prod\nuced and delivered, with the main technology delivered by an external vendor.\nThe business needs an experienced Delivery Lead to take accountability for delivery and the go-live date. The programme has an aggressive timeline.\nThe Role\nAs Delivery Lead, you'll lead a project within a wider operations transformation programme and be accountable for landing it on time. You'll set up the plan, governance and cadence, manage the vendor directly, and bring together a mixed team of employees, contractors and suppliers.\nYou'll report day to day to the Programme Manager and work with senior stakeholders, including the Head of Content Operations. This is a delivery-led role. When the project needs it, you'll step into business analysis or product ownership tasks, such as shaping requirements or prioritising the backlog, but you won't be doing three jobs at once.\nKey responsibilities\n• Own the delivery plan, critical path, dependencies, RAID and change control through to go-live\n• Manage the delivery vendor day to day, including scope, progress, quality and escalations\n• Lead a blended team of employees, contractors and third parties\n• Make trade-offs to protect the date, and raise risks early with options\n• Run governance, including stand-ups, steering groups and clear status reporting\n• Work with senior sponsors and business owners to keep the project aligned to the programme goals\n• Step into requirements, user stories, process mapping and backlog prioritisation when needed\n• Prepare for go-live, including testing, training, communications, cutover and handover to business as usual\nWhat we're looking for\n• Proven experience as a Delivery Lead or Project Manager on operations or business transformation\n• Direct experience managing vendors or suppliers through delivery\n• A record of delivering to fixed dates in compressed timeframes\n• Strong planning, RAID and governance skills\n• Experience leading blended teams of staff, contractors and third parties\n• Flexible and adaptable, comfortable stepping into BA or product tasks as needed\n• Clear, concise communication with senior stakeholders\n• Sound judgement under pressure, and a habit of making decisions quickly\nNice to have\n• Experience in content operations, production workflows or typesetting\n• Experience in publishing or media\n• Experience with vendor-delivered programmes or RFP-to-delivery handovers\n• Recognised qualifications such as PRINCE2, APM, PMP, Scrum or SAFe\n• Familiarity with Jira, Confluence or Smartsheet\n• Business analysis or product ownership experience\nPlease apply now for more details!\nJoel Hawkins - Director\njoel.hawkins@sentinelit.com\n+44 1892 484 345",
+   "type": "",
+   "query": "IT Business Analyst in the last week",
+   "key": "senioritbusinessanalyst|sentinel",
+   "firstSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "sources": [
+    "Google Jobs · LinkedIn"
+   ]
+  },
   {
    "title": "Solution Engineer - FSI Emerging Enterprise",
    "company": "Snowflake",
@@ -464,7 +825,7 @@
    "query": "SAP Business Analyst",
    "key": "sapgebutransformationcelead24monthsftc|ernstyoung",
    "firstSeen": "2026-10-30T11:22:37+00:00",
-   "lastSeen": "2026-12-14T22:28:05+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
    "sources": [
     "Jooble"
    ]
@@ -483,7 +844,7 @@
    "query": "SAP Business Analyst",
    "key": "solarbessservicetechnicianaporsap|tesla",
    "firstSeen": "2026-10-22T10:08:24+00:00",
-   "lastSeen": "2026-12-12T20:41:35+00:00",
+   "lastSeen": "2026-12-17T11:38:20+00:00",
    "sources": [
     "Jooble"
    ]

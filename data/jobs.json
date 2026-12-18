@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-17T11:38:20+00:00",
+ "updated": "2026-12-18T11:15:27+00:00",
  "sources": [
   "Jooble",
   "Google Jobs"
  ],
- "added": 19,
+ "added": 0,
  "errors": [],
  "usage": {
   "apify_month": "2026-10",
   "apify_results": 163,
-  "apify_spent_usd": 0.26,
-  "jooble_requests": 78
+  "apify_spent_usd": 0.36,
+  "jooble_requests": 79
  },
  "jobs": [
   {
@@ -825,7 +825,7 @@
    "query": "SAP Business Analyst",
    "key": "sapgebutransformationcelead24monthsftc|ernstyoung",
    "firstSeen": "2026-10-30T11:22:37+00:00",
-   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-18T11:15:27+00:00",
    "sources": [
     "Jooble"
    ]
@@ -844,7 +844,7 @@
    "query": "SAP Business Analyst",
    "key": "solarbessservicetechnicianaporsap|tesla",
    "firstSeen": "2026-10-22T10:08:24+00:00",
-   "lastSeen": "2026-12-17T11:38:20+00:00",
+   "lastSeen": "2026-12-18T11:15:27+00:00",
    "sources": [
     "Jooble"
    ]

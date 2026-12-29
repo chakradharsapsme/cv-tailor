@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:10:36+00:00",
+ "updated": "2026-12-29T13:28:39+00:00",
  "sources": [
   "Jooble",
   "Google Jobs"
@@ -9,8 +9,8 @@
  "usage": {
   "apify_month": "2026-10",
   "apify_results": 163,
-  "apify_spent_usd": 0.08,
-  "jooble_requests": 89
+  "apify_spent_usd": 0.09,
+  "jooble_requests": 90
  },
  "jobs": [
   {
